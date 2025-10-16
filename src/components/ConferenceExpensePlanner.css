@@ -1,0 +1,59 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  height: 100%;
+  background-color: #f5f6fa;
+}
+.landing-container {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: center; 
+  background: url("https://images.unsplash.com/photo-1540575467063-178a50c2df87?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Y29uZmVyZW5jZXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=600")no-repeat center center/cover;
+  color: white;
+  overflow: hidden;
+  padding: 6% 8%;
+}
+.overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0,0,0,0.55);
+  backdrop-filter: blur(3px);
+  z-index: 1;
+}
+.left, .right {
+  position: relative;
+  z-index: 2;
+}
+.left {
+  text-align: left;
+  width: 40%;
+}
+left h1 {
+  font-size: 3rem;
+  margin: 0 0 10px 0;
+}
+.left p {
+  margin: 0 0 20px 0;
+  color: #e6e6e6;
+}
+.get-started-btn {
+  background-color: yellow;
+  padding: 12px 30px;
+  font-size: 1.1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+.btn:hover {
+  background-color: #ffd480;
+}
+right {
+  width: 50%;
+  color: #dcdcdc;
+  line-height: 1.6;
+}
+

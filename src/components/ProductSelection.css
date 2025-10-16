@@ -1,0 +1,237 @@
+.product-selection {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  backdrop-filter: blur(8px);
+  background-color: rgba(255, 255, 255, 0.25);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #002f6c;
+}
+.navbar {
+  background-color: #002f6c;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+  box-shadow: 0 3px 8px rgba(197, 201, 169, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.navbar-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+nav button{
+  padding: 10px;
+  margin: 10px;
+  background-color: #f7c063;
+  color:#333;
+}
+.details-btn {
+  background-color: #f5b041;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.show-details-btn:hover {
+  background-color: #f7c063;
+}
+.content {
+  flex: 1;
+  padding: 40px 80px;
+}
+
+.section {
+  background-color: rgba(255, 255, 255, 0.95);
+  border-radius: 12px;
+  padding: 30px;
+  margin-bottom: 40px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.section:first-of-type {
+  margin-top: 1200px;
+}
+.section-title {
+  background-color: #002f6c;
+  color: white;
+  font-size: 1.4rem;
+  font-weight: 600;
+  text-align: center;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 25px;
+}
+.card {
+  background-color: white;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+  border: 1px solid #e1e1e1;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card-img {
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+.card h3 {
+  margin-bottom: 8px;
+  color: #002f6c;
+}
+.card p {
+  margin: 5px 0;
+  color: #333;
+}
+.counter {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-top: 10px;
+}
+.counter button {
+  background-color: #00bfa6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  width: 32px;
+  height: 32px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+.counter button:hover {
+  background-color: #00d4b0;
+}
+.counter span {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+.meals-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+}
+.meal-card {
+  background-color: white;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+  border: 1px solid #e1e1e1;
+  width: 220px;
+}
+.meal-card h3 {
+  color: #002f6c;
+}
+.meal-input {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: center;
+}
+.meal-input input {
+  width: 60%;
+  text-align: center;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 5px;
+  font-size: 1rem;
+}
+.total {
+  text-align: center;
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 12px;
+  margin-top: 25px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #002f6c;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+.footer {
+  background-color: #002f6c;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+.modal-content {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  width: 500px;
+  max-height: 80vh;
+  overflow-y: auto;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+.modal-content h2 {
+  color: #002f6c;
+  margin-bottom: 15px;
+}
+.modal-content button {
+  margin-top: 20px;
+  background-color: #f5b041;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.modal-content button:hover {
+  background-color: #f7c063;
+}
+.details-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 15px 0;
+}
+.details-table th,
+.details-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+.details-table th {
+  background-color: #002f6c;
+  color: white;
+}
+
+
+
